@@ -1,6 +1,7 @@
 "query:Technology:tags # \"tech\" and unread = \"yes\""
 "query:Misc:tags # \"misc\""
 "query:DBalears:tags # \"dbalears\""
+"query:Gov:tags # \"gov\""
 "query:Linux:tags # \"linux\""
 "query:Privacy:tags # \"privacy\""
 
@@ -65,6 +66,9 @@ https://www.dbalears.cat/autor/antonia-salas.rss "~Antònia Salas" ! dbalears
 # Linux
 https://planet.debian.org/rss10.xml "~Planet Debian" ! linux
 https://www.debian.org/News/news "~Debian News" ! linux
+
+# Gov
+https://bsky.app/profile/aesangob.bsky.social/rss "AESAN" ! gov
 
 # Privacy
 # Reason: Archived
